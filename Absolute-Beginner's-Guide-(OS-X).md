@@ -27,7 +27,7 @@ If you don't like reading, there are plenty of YouTube video tutorials to get yo
 
 Homebrew is a package manager for OS X, which facilitates installing and upgrading various software goodies. Think of it like the Mac App Store for open source software.
 
-To install Homebrew, follow the instructions at the bottom of this page: http://brew.sh
+To install Homebrew, follow the instructions at the bottom [Homebrew's homepage][homebrew]
 
 In order to build software, Homebrew requires Apple's Command Line Tools. The easiest way to install the Command Line Tools is by entering the following in Terminal.app:
 
@@ -55,6 +55,8 @@ Add `/usr/local/bin` to the top of that list, so it reads:
     /sbin
 
 Exit and save. Restart Terminal.app and rerun `brew doctor`. You should now be ready to brew.
+
+[homebrew]: http://brew.sh "Homebrew"
 
 ### Installing Cocoa Emacs with Homebrew
 
