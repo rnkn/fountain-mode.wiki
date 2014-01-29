@@ -1,5 +1,4 @@
-What is Emacs?
-==============
+## What is Emacs?
 
 Emacs is a text editor. But it's much more than that. Its core is written in C, but most of its functionality is written is Emacs Lisp, a programming language for which Emacs is the interpreter, meaning that Emacs can effectively edit itself.
 
@@ -7,15 +6,13 @@ Emacs comes preinstalled in Mac OS X, just open Terminal.app and run `emacs`. To
 
 Unfortunately, the version of GNU Emacs that ships with OS X is very old and will not run Fountain Mode, so you'll need to install the latest version of Emacs to get the goods.
 
-Installing Emacs
-================
+## Installing Emacs
 
 There are two ways to install Emacs: the easy way and the right way. The easy way will get you up and running fastest, but your installation will be difficult to keep up-to-date; the right way will seem a little harder, but you will easily be able to update or remove Emacs (as well as a host of other software).
 
 If you'd prefer the easiest possible route, skip forward to **Installing Emacs the Easy Way**. Otherwise, keep reading.
 
-Installing Emacs the Right Way
-------------------------------
+### Installing Emacs the Right Way
 
 This method will walk you through the following steps:
 
@@ -24,8 +21,7 @@ This method will walk you through the following steps:
 3. Adding [MELPA][] to Emacs
 4. Install Fountain Mode
 
-Navigating the Command Line (Terminal.app)
-------------------------------------------
+### Navigating the Command Line (Terminal.app)
 
 In order to install Emacs _the right way_ you should install it with Homebrew, which requires some basic copy/paste on in the command line (Terminal.app). For those who have never worked on the command line, Terminal.app seems like a scary backdoor into the inner workings of your Mac, where one wrong command could permanently erase all your data. While it's true that the `rm` command really does _permanently erase_ files, the shell needn't be scary.
 
@@ -37,9 +33,7 @@ If you don't like reading, there are plenty of YouTube video tutorials to get yo
 [Command Line Primer]: https://developer.apple.com/library/mac/documentation/OpenSource/Conceptual/ShellScripting/CommandLInePrimer/CommandLine.html "Command Line Primer"
 [video]: http://youtu.be/24Vn7DPXclA "Terminal Lesson 1"
 
-
-Installing Homebrew
--------------------
+### Installing Homebrew
 
 Homebrew is a package manager for OS X, which facilitates installing and upgrading various software goodies. Think of it like the Mac App Store for open source software.
 
@@ -72,8 +66,7 @@ Add `/usr/local/bin` to the top of that list, so it reads:
 
 Exit and save. Restart Terminal.app and rerun `brew doctor`. You should now be ready to brew.
 
-Installing Cocoa Emacs with Homebrew
-------------------------------------
+### Installing Cocoa Emacs with Homebrew
 
 In order to have Emacs run just like every other OS X app, enter the following:
 
@@ -85,13 +78,11 @@ Emacs will download and build automatically. Homebrew will then prompt you to en
 
 Now you will be able to run Emacs.app from `/Applications/Emacs.app`
 
-Installing Emacs the Easy Way
------------------------------
+### Installing Emacs the Easy Way
 
 Download a prebuilt DMG from http://emacsformacosx.com and install. Emacs.app will be in your `/Applications` folder.
 
-Adding MELPA
-------------
+### Adding MELPA
 
 Now that you have Emacs up and running and have familiarized yourself with the basics (don't worry, it takes years if not decades to really get a handle on _everything_ that Emacs can do) you can add [MELPA][] (or: Milkypostman's Emacs Lisp Package Archive).
 
@@ -101,11 +92,12 @@ Insert a new element named `melpa` with the URL `http://melpa.milkbox.net/packag
 
 [MELPA]: http://melpa.milkbox.net "MELPA"
 
-Installing Fountain Mode
-------------------------
+### Installing Fountain Mode
 
 To install Fountain Mode via MELPA:
 
     M-x package-install RET fountain-mode
 
-You're done! Open a `.fountain` file, enter `M-x fountain-mode` and you'll be using Fountain Mode.
+You're done! To switch to Fountain Mode:
+
+    M-x fountain-mode
