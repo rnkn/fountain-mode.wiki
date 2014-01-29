@@ -1,7 +1,7 @@
 What is Emacs?
 ==============
 
-At its core, Emacs is a text editor. But it's much more than that. Its core is written in C, but most of its functionality is written is Emacs Lisp, a programming language for which Emacs is the interpreter, meaning that Emacs can effectively edit itself.
+Emacs is a text editor. But it's much more than that. Its core is written in C, but most of its functionality is written is Emacs Lisp, a programming language for which Emacs is the interpreter, meaning that Emacs can effectively edit itself.
 
 Emacs comes preinstalled in Mac OS X, just open Terminal.app and run `emacs`. To get a feel for it, run the interactive tutorial by pressing `control-h t`.
 
