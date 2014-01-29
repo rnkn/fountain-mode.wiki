@@ -18,7 +18,7 @@ In order to install Emacs _the right way_ you should install it with Homebrew, w
 
 Given that this guide is for the Absolute Beginner, I'm recommending familiarizing yourself by reading the [Command Line Primer][] section of Apple's _Shell Scripting Primer_.
 
-If you don't like reading, there are plenty of YouTube video tutorials to get your feet wet. The best I've found is [this teenager's][video] series.
+If you don't like reading, there are plenty of YouTube video tutorials to get your feet wet. The best I've found is [this teenager's series][video].
 
 [Command Line Primer]: https://developer.apple.com/library/mac/documentation/OpenSource/Conceptual/ShellScripting/CommandLInePrimer/CommandLine.html "Command Line Primer"
 [video]: http://youtu.be/24Vn7DPXclA "Terminal Lesson 1"
