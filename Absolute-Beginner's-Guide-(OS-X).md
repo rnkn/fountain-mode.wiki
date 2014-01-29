@@ -6,20 +6,11 @@ Emacs comes preinstalled in Mac OS X, just open Terminal.app and run `emacs`. To
 
 Unfortunately, the version of GNU Emacs that ships with OS X is very old and will not run Fountain Mode, so you'll need to install the latest version of Emacs to get the goods.
 
-## Installing Emacs
+## Installing Emacs the Right Way
 
 There are two ways to install Emacs: the easy way and the right way. The easy way will get you up and running fastest, but your installation will be difficult to keep up-to-date; the right way will seem a little harder, but you will easily be able to update or remove Emacs (as well as a host of other software).
 
 If you'd prefer the easiest possible route, skip forward to **Installing Emacs the Easy Way**. Otherwise, keep reading.
-
-### Installing Emacs the Right Way
-
-This method will walk you through the following steps:
-
-1. Installing Homebrew
-2. Installing Emacs
-3. Adding [MELPA][] to Emacs
-4. Install Fountain Mode
 
 ### Navigating the Command Line (Terminal.app)
 
@@ -78,7 +69,7 @@ Emacs will download and build automatically. Homebrew will then prompt you to en
 
 Now you will be able to run Emacs.app from `/Applications/Emacs.app`
 
-### Installing Emacs the Easy Way
+## Installing Emacs the Easy Way
 
 Download a prebuilt DMG from http://emacsformacosx.com and install. Emacs.app will be in your `/Applications` folder.
 
