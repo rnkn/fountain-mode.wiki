@@ -82,7 +82,7 @@ Now you will be able to run Emacs.app from `/Applications/Emacs.app`
 
 Download a prebuilt DMG from http://emacsformacosx.com and install. Emacs.app will be in your `/Applications` folder.
 
-### Adding MELPA
+## Adding MELPA
 
 Now that you have Emacs up and running and have familiarized yourself with the basics (don't worry, it takes years if not decades to really get a handle on _everything_ that Emacs can do) you can add [MELPA][] (or: Milkypostman's Emacs Lisp Package Archive).
 
@@ -92,7 +92,7 @@ Insert a new element named `melpa` with the URL `http://melpa.milkbox.net/packag
 
 [MELPA]: http://melpa.milkbox.net "MELPA"
 
-### Installing Fountain Mode
+## Installing Fountain Mode
 
 To install Fountain Mode via MELPA:
 
