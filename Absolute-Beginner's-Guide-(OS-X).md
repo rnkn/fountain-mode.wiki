@@ -16,11 +16,10 @@ If you'd prefer the easiest possible route, skip forward to **Installing Emacs t
 
 In order to install Emacs _the right way_ you should install it with Homebrew, which requires some basic copy/paste on in the command line (Terminal.app). For those who have never worked on the command line, Terminal.app seems like a scary backdoor into the inner workings of your Mac, where one wrong command could permanently erase all your data. While it's true that the `rm` command really does _permanently erase_ files, the shell needn't be scary.
 
-Given that this guide is for the Absolute Beginner, I'm recommending familiarizing yourself by reading the [Before You Begin][] section of the Apple _Shell Scripting Primer_ and the appendix item [Command Line Primer][].
+Given that this guide is for the Absolute Beginner, I'm recommending familiarizing yourself by reading the [Command Line Primer][] section of Apple's _Shell Scripting Primer_.
 
 If you don't like reading, there are plenty of YouTube video tutorials to get your feet wet. The best I've found is [this teenager's][video] series.
 
-[Before You Begin]: https://developer.apple.com/library/mac/documentation/OpenSource/Conceptual/ShellScripting/BeforeYouBegin/BeforeYouBegin.html "Before You Begin"
 [Command Line Primer]: https://developer.apple.com/library/mac/documentation/OpenSource/Conceptual/ShellScripting/CommandLInePrimer/CommandLine.html "Command Line Primer"
 [video]: http://youtu.be/24Vn7DPXclA "Terminal Lesson 1"
 
