@@ -64,9 +64,9 @@ Exit and save. Restart Terminal.app and rerun `brew doctor`. You should now be r
 
 In order to have Emacs run just like every other OS X app, enter the following:
 
-    brew install emacs --cocoa
+    brew install emacs --cocoa --srgb
 
-Emacs will download and build automatically. Homebrew will then prompt you to enter:
+Emacs will download and build automatically. The `cocoa` flag is to build a regular Emacs.app, the `srgb` flag is to use pretty colours. Homebrew will then prompt you to enter:
 
     brew linkapps
 
