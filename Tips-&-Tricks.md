@@ -27,7 +27,7 @@ Eventually I'd like to include a proper notes navigator, but for the meantime th
         (interactive)
         (occur fountain-note-regexp))
 
-    (eval-after-load "fountain"
+    (eval-after-load 'fountain-mode
         '(progn
             (define-key fountain-mode-map (kbd "M-s 1") '--fountain-occur-notes)))
 
