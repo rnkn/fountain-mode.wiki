@@ -32,3 +32,5 @@ Eventually I'd like to include a proper notes navigator, but for the meantime th
   '(progn
      (define-key fountain-mode-map (kbd "M-s 1") '--fountain-occur-notes)))
 ```
+
+Now `M-s 1` will create an Occur buffer for navigating note.
