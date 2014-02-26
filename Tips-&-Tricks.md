@@ -1,5 +1,4 @@
-Fountain Mode hooks
--------------------
+### Fountain Mode hooks
 
 ```
 (add-hook 'fountain-mode-hook
@@ -17,8 +16,7 @@ The above hook:
 - turns on Flyspell
 - turns on Outline Minor Mode using section headers (`#`).
 
-Getting a notes navigator
--------------------------
+### Getting a notes navigator
 
 Eventually I'd like to include a proper notes navigator, but for the meantime the `occur` function works quite well. Add the following to your `.emacs` or `init.el` file:
 
