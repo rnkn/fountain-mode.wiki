@@ -21,7 +21,7 @@ The above hook:
 Eventually I'd like to include a proper notes navigator, but for the meantime the `occur` function works quite well. Add the following to your `.emacs` or `init.el` file:
 
 ```
-(defun --fountain-occur-notes ()
+(defun --fountain-occur-notes () ; the -- prefix is a personal preference
   "Display the *Occur* buffer searching `fountain-note-regexp'."
   (interactive)
   (occur fountain-note-regexp))
