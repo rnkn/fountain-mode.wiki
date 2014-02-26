@@ -30,5 +30,5 @@ Eventually I'd like to include a proper notes navigator, but for the meantime th
 
 (eval-after-load "fountain"
   '(progn
-     (define-key fountain-map (kbd "M-s 1") '--fountain-occur-notes)))
+     (define-key fountain-mode-map (kbd "M-s 1") '--fountain-occur-notes)))
 ```
