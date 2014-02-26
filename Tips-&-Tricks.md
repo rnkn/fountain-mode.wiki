@@ -1,3 +1,7 @@
+### Font Lock syntax highlighting
+
+Font Lock is notoriously bad at multi-line syntax highlighting. If it bugs you, hit `M-o M-o (font-lock-fontify-block)` with the point at the offending section of text.
+
 ### Fountain Mode hooks
 
 ```
