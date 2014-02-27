@@ -22,7 +22,7 @@ The above hook:
 - turns on Flyspell
 - turns on Outline Minor Mode using section headers (`#`).
 
-### Getting a synopsis and/or notes navigator
+### Getting a synopsis and notes navigator
 
 Eventually I'd like to include a proper navigator for scene synopses and
 notes, but for the meantime the `occur` function works quite well. Add
