@@ -1,5 +1,3 @@
-### Clean margins
-
 It's nice to write without distraction. This function will set the text
 width to a specified prefix or 82 columns (I use 66 columns).
 
