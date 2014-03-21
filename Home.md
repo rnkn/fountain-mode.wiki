@@ -4,6 +4,8 @@ Welcome to the Fountain Mode wiki.
 
 - [[Absolute Beginner's Guide (OS X)]]
 
-### Other
+### Extending Fountain Mode
 
+- [[Getting a Navigator]]
+- [[Clean Margins]]
 - [[Tips & Tricks]]
