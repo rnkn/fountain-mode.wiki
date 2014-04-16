@@ -7,5 +7,4 @@ Welcome to the Fountain Mode wiki.
 ### Extending Fountain Mode
 
 - [[Getting a Navigator]]
-- [[Clean Margins]]
 - [[Tips & Tricks]]
