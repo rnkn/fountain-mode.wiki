@@ -29,7 +29,7 @@ in a screenplay, and can actually convince readers that it's not a
 mistake, the decision to only export single blank lines is a
 no-brainer.
 
-To force a blank link, see #18.
+To force a blank link, see #18 
 
 ### Comments (Boneyard)
 
