@@ -35,6 +35,14 @@ Both syntax will be parsed as comments, however you can make the latter default 
 
 The official spec says transitions end in `TO:` but you can add whatever suffixes you like to `fountain-trans-list`.
 
+### Punctuation
+
+The official spec says that no conversion is performed on punctuation. This doesn't work well for Emacs if you want to include "smart quotes". Setting the option `fountain-export-convert-quotes` will convert TeX-style quotes in the following:
+
+    TITLE: ``DON'T LOOK NOW''
+    
+    TITLE: “DON’T LOOK NOW”
+
 ### Non-breaking Space
 
 You can insert a non-breaking space (useful for avoiding hanging dashes) by inserting `\\s` (backslash space). The following will prevent a hanging dash at the end of Charlie's line.
