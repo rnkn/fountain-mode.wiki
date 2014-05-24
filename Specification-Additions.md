@@ -31,6 +31,10 @@ Fountain Mode supports two comments syntaxes.
 
 Both syntax will be parsed as comments, however you can make the latter default with the option `fountain-switch-comment-syntax`. The reason for supporting both isn't rocket science, Fountain takes its commenting syntax from the C programming language, which has a [well-documented problem](https://en.wikipedia.org/wiki/C_syntax#Comments) of accidental nested comments. This problem is already solved; I'm just taking the same solution and applying it here.
 
+### Transitions
+
+The official spec says transitions end in `TO:` but you can add whatever suffixes you like to `fountain-trans-list`.
+
 ### Non-breaking Space
 
 You can insert a non-breaking space (useful for avoiding hanging dashes) by inserting `\\s` (backslash space). The following will prevent a hanging dash at the end of Charlie's line.
