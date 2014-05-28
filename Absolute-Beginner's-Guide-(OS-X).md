@@ -29,19 +29,21 @@ If you don't like reading, there are plenty of YouTube video tutorials to get yo
 
 Homebrew is a package manager for OS X, which facilitates installing and upgrading various software goodies. Think of it like the Mac App Store for open source software.
 
-To install Homebrew, follow the instructions at the bottom of [Homebrew's homepage][homebrew]
+To install Homebrew, follow the instructions at the bottom of [Homebrew's homepage][homebrew].
 
-In order to build software, Homebrew requires Apple's Command Line Tools. The easiest way to install the Command Line Tools is by entering the following in Terminal.app:
+In order to build software, Homebrew requires Apple's Command Line Tools, which will install automatically if you're running a recent version of OS X. If not, enter the following at the console:
 
     xcode-select --install
 
-This may not work depending on your version of OS X. If not, download the latest CLT from https://developer.apple.com/downloads/
+If you have an even older version of OS X, this may not work. If this is the case, download the latest Command Line Tools from https://developer.apple.com/downloads/
 
-Run `brew doctor` to check if your system is ready to build software. It will probably complain that `/usr/local/bin` is not in your path. Enter the following:
+Run `brew doctor` to check if your system is ready to build software. If it complains that `/usr/local/bin` is not in your path. Enter the following:
 
-    sudo nano /etc/paths
+    sudo emacs /etc/paths
 
-You will need to enter your admin password, then the `paths` file will open in nano. You should see the following:
+You will need to enter your admin password, then the `paths` file will open in Emacs. This is the older, built-in version of Emacs with which you've already familiarised yourself.
+
+You should see the following:
 
     /usr/bin
     /bin
@@ -56,7 +58,7 @@ Add `/usr/local/bin` to the top of that list, so it reads:
     /usr/sbin
     /sbin
 
-Exit and save. Restart Terminal.app and rerun `brew doctor`. You should now be ready to brew.
+Type `control-X control-S` to save, then `control-X control-C` to close Emacs. Restart Terminal.app and rerun `brew doctor`. You should now be ready to brew.
 
 [homebrew]: http://brew.sh "Homebrew"
 
