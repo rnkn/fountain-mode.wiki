@@ -11,7 +11,3 @@ Welcome to the Fountain Mode wiki.
 ### Extending
 
 - [[Tips & Tricks]]
-
-### Development
-
-- [[Roadmap]]
