@@ -2,7 +2,7 @@
 
 Emacs is a text editor. But it's much more than that. Its core is written in C, but most of its functionality is written is Emacs Lisp, a programming language for which Emacs is the interpreter, meaning that Emacs can effectively edit itself.
 
-Emacs comes preinstalled in Mac OS X, just open Terminal.app and run `emacs`. To get a feel for it, run the interactive tutorial by pressing `control-H T`.
+Emacs comes preinstalled in Mac OS X, just open Terminal.app and run `emacs`. To get a feel for it, run the interactive tutorial by pressing `control-h t`.
 
 Unfortunately, the version of GNU Emacs that ships with OS X is very old and will not run Fountain Mode, so you'll need to install the latest version of Emacs to get the goods.
 
@@ -10,13 +10,13 @@ There are two ways to install Emacs: the easy way and the right way. The easy wa
 
 ## Installing Emacs the Easy Way
 
-Download a prebuilt DMG from http://emacsformacosx.com and install. Emacs.app will be in your `/Applications` folder.
+Download a prebuilt .dmg from http://emacsformacosx.com and install. Emacs.app will be in your `/Applications` folder.
 
 ## Installing Emacs the Right Way
 
 ### Navigating the Command Line (Terminal.app)
 
-In order to install Emacs _the right way_ you should install it with Homebrew, which requires some basic copy/paste on in the command line (Terminal.app). For those who have never worked on the command line, Terminal.app seems like a scary backdoor into the inner workings of your Mac, where one wrong command could permanently erase all your data. While it's true that the `rm` command really does _permanently erase_ files, the shell needn't be scary.
+In order to install Emacs _the right way_ you should install it with Homebrew, which requires some basic copy/paste on in the command line (Terminal.app). For those who have never worked on the command line, it may seem like a scary backdoor into the inner workings of your Mac, where one wrong command could permanently erase all your data. While it's true that the `rm` command really does _permanently erase_ files, the command line needn't be scary.
 
 Given that this guide is for the Absolute Beginner, I'm recommending familiarizing yourself by reading the [Command Line Primer][] section of Apple's _Shell Scripting Primer_.
 
@@ -37,28 +37,9 @@ In order to build software, Homebrew requires Apple's Command Line Tools, which 
 
 If you have an even older version of OS X, this may not work. If this is the case, download the latest Command Line Tools from https://developer.apple.com/downloads/
 
-Run `brew doctor` to check if your system is ready to build software. If it complains that `/usr/local/bin` is not in your path. Enter the following:
+Run `brew doctor` to check if your system is ready to build software. It might complain that `/usr/bin` comes before `/usr/local/bin` in your path, but you should get a helpful command to fix that:
 
-    sudo emacs /etc/paths
-
-You will need to enter your admin password, then the `paths` file will open in Emacs. This is the older, built-in version of Emacs with which you've already familiarised yourself.
-
-You should see the following:
-
-    /usr/bin
-    /bin
-    /usr/sbin
-    /sbin
-
-Add `/usr/local/bin` to the top of that list, so it reads:
-
-    /usr/local/bin
-    /usr/bin
-    /bin
-    /usr/sbin
-    /sbin
-
-Type `control-X control-S` to save, then `control-X control-C` to close Emacs. Restart Terminal.app and rerun `brew doctor`. You should now be ready to brew.
+    echo export PATH="/usr/local/bin:$PATH" >> ~/.bash_profile
 
 [homebrew]: http://brew.sh "Homebrew"
 
@@ -75,15 +56,15 @@ Emacs will download and build automatically. The `cocoa` flag is to build a regu
 Now you will be able to run Emacs.app from `/Applications/Emacs.app`
 
 
-## Adding MELPA
+## Adding MELPA-stable
 
-Now that you have Emacs up and running and have familiarized yourself with the basics (don't worry, it takes years if not decades to really get a handle on _everything_ that Emacs can do) you can add [MELPA][] (or: Milkypostman's Emacs Lisp Package Archive).
+Now that you have Emacs up and running and have familiarized yourself with the basics (don't worry, it takes years if not decades to really get a handle on _everything_ that Emacs can do) you can add [MELPA-stable][] (or: Milkypostman's Emacs Lisp Package Archive).
 
     M-x customize-variable RET package-archives
 
-Insert a new element named `melpa` with the URL `http://melpa.milkbox.net/packages/`. Save for future sessions.
+Insert a new element named `melpa` with the URL `http://melpa-stable.milkbox.net/packages/`. Save for future sessions.
 
-[MELPA]: http://melpa.milkbox.net "MELPA"
+[MELPA-stable]: http://melpa-stable.milkbox.net "MELPA"
 
 ## Installing Fountain Mode
 
