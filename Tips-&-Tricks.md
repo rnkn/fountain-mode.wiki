@@ -1,8 +1,8 @@
 Basic Text Editing
 ------------------
 
-It's worthwhile reading Emacs manual section 7, [Basic Editing
-Commands][].
+It's worthwhile reading Emacs manual section [Basic Editing Commands][].
+Here are a few useful key-bindings:
 
 - `M-c` to capitalize word
 - `M-l` to downcase word
