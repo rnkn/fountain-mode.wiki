@@ -44,9 +44,14 @@ Use Olivetti
 [Olivetti][] is a minor mode I created for a nice writing environment.
 You set a desired text body width to automatically resize window margins
 to keep the text comfortably in the middle of the window. Also,
-optionally hide the mode-line. This functionality was initially built in
-to Fountain Mode, but I found it useful in other modes, hence Olivetti
-was born!
+optionally hide the mode-line.
+
+You can turn on Olivetti every time you start Fountain Mode by adding
+the hook `turn-on-olivetti-mode`, in which case you can remove the
+default `turn-on-visual-line-mode` since Olivetti does this.
+
+This functionality was initially built in to Fountain Mode, but I found
+it useful in other modes, hence Olivetti was born!
 
 [olivetti]: https://github.com/rnkn/olivetti "Olivetti"
 
