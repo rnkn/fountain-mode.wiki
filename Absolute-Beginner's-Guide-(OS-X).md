@@ -92,7 +92,7 @@ get a handle on _everything_ that Emacs can do) you can add
 
 (This means opt-X "customize-variable" return "package-archives").
 
-Insert a new element named `melpa` with the URL
+Insert a new element named `melpa-stable` with the URL
 `http://stable.melpa.org/packages/`. Save for future sessions.
 
 [melpa-stable]: http://stable.melpa.org "MELPA"
