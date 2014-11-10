@@ -98,10 +98,10 @@ You can add
 (This means hold option, press x, then enter
 "customize-variable" return "package-archives").
 
-Insert a new element named `melpa` with the URL
-`http://melpa-stable.milkbox.net/packages/`. Save for future sessions.
+Insert a new element named `melpa-stable` with the URL
+`http://stable.melpa.org/packages/`. Save for future sessions.
 
-[melpa-stable]: http://melpa-stable.milkbox.net "MELPA"
+[melpa-stable]: http://stable.melpa.org "MELPA"
 
 Installing Fountain Mode
 ------------------------
