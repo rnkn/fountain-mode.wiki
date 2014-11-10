@@ -18,19 +18,19 @@ Navigating the Command Line (Terminal.app)
 ------------------------------------------
 
 In order to install Emacs _the right way_ you should install it with
-Homebrew, which requires some basic copy/paste on in the command line
+Homebrew, which requires some basic copy/paste on the command line
 (Terminal.app). For those who have never worked on the command line, it
-may seem like a scary backdoor into the inner workings of your Mac,
-where one wrong command could permanently erase all your data. While
+may seem like a scary backdoor into the inner workings of your Mac
+where one wrong command could erase all your data. While
 it's true that the `rm` command really does _permanently erase_ files,
-the command line needn't be scary.
+you can chill, because you can probably skip this step without a hitch.
 
-Given that this guide is for the Absolute Beginner, I'm recommending
+However, given that this guide is for the Absolute Beginner, I'm recommending
 familiarizing yourself by reading the [Command Line Primer][] section of
 Apple's _Shell Scripting Primer_.
 
 If you don't like reading, there are plenty of YouTube video tutorials
-to get your feet wet. The best I've found is
+to get your toes wet. The best I've found is
 [this teenager's series][video].
 
 [command line primer]: https://developer.apple.com/library/mac/documentation/OpenSource/Conceptual/ShellScripting/CommandLInePrimer/CommandLine.html "Command Line Primer"
@@ -70,27 +70,33 @@ Installing Cocoa Emacs with Homebrew
 In order to have Emacs run just like every other OS X app, enter the
 following:
 
-    brew install emacs --cocoa --srgb
+    brew install emacs --cocoa
 
 Emacs will download and build automatically. The `cocoa` flag is to
-build a regular Emacs.app, the `srgb` flag is to use pretty colours.
+build a regular Emacs.app.
 Homebrew will then prompt you to enter:
 
     brew linkapps
 
-Now you will be able to run Emacs.app from `/Applications/Emacs.app`
+Now you will be able to run Emacs.app from `/Applications/Emacs.app`.
+(Unlike Mavericks, Yosemite Spotlight will now find Emacs.app hidden
+away in `/usr/local/bin` hooray!)
 
 Adding MELPA-stable
 -------------------
 
 Now that you have Emacs up and running and have familiarized yourself
-with the basics (don't worry, it takes years if not decades to really
-get a handle on _everything_ that Emacs can do) you can add
+with the basics. Don't worry if you're overwhelmed, it takes years to
+get a handle on the immense power of Emacs...
+no one really knows the full extent of this power.
+
+You can add
 [MELPA-stable][] (or: Milkypostman's Emacs Lisp Package Archive).
 
     M-x customize-variable RET package-archives
 
-(This means opt-X "customize-variable" return "package-archives").
+(This means hold option, press x, then enter
+"customize-variable" return "package-archives").
 
 Insert a new element named `melpa` with the URL
 `http://melpa-stable.milkbox.net/packages/`. Save for future sessions.
