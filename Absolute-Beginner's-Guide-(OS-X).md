@@ -80,7 +80,7 @@ Homebrew will then prompt you to enter:
 
 Now you will be able to run Emacs.app from `/Applications/Emacs.app`.
 (Unlike Mavericks, Yosemite Spotlight will now find Emacs.app hidden
-away in `/usr/local/bin` hooray!)
+away in `/usr/local/Cellar/emacs/XX.X/` hooray!)
 
 Adding MELPA-stable
 -------------------
