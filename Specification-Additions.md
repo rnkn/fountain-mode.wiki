@@ -1,11 +1,14 @@
 The Fountain syntax specification maintained by Stu Maschwitz and John
-August is available at http://fountain.io/syntax/. The following
+August is available at <http://fountain.io/syntax/>. The following
 details additions to that specification specific to Fountain Mode.
+
+### Scene Numbers
+
+Support forthcoming.
 
 ### Dual Dialog
 
-Currently not supported. Despite my sentiments that dual dialogue is
-just bad writing, I will incorporate it one day.
+Support forthcoming.
 
 ### Multiple Blank Lines
 
@@ -50,8 +53,9 @@ just taking the same solution and applying it here.
 
 ### Transitions
 
-The official spec says transitions end in `TO:` but you can add
-whatever suffixes you like to `fountain-trans-list`.
+The official spec says transitions end in `TO:` but in the spirit of
+open source, you can add whatever suffixes you like to
+`fountain-trans-list`.
 
 ### Punctuation
 
@@ -66,12 +70,18 @@ convert TeX-style quotes in the following:
 
 ### Non-breaking Space
 
-You can insert a non-breaking space (useful for avoiding hanging
-dashes) by inserting `\\s` (backslash space). The following will
-prevent a hanging dash at the end of Charlie's line.
+Non-breaking spaces are useful for avoiding hanging dashes and make sure
+names and such remain on the same line. It's just cleaner.
+
+You can insert a non-breaking space by inserting `\\s` (backslash
+space). The following will prevent a hanging dash at the end of
+Charlie's line.
 
     CHARLIE
     I don't want to deal with any hanging dashes, I'm\ -
     
     STEPHANIE
     Too dashing?
+
+For compatibility with other Fountain apps, you can add a non-breaking
+space with `C-x 8 RET non-breaking space RET`.
