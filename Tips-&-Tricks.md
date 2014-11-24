@@ -16,7 +16,7 @@ Here are a few useful key-bindings:
 - `M-<` to jump to beginning of buffer (add a numeric prefix to jump to
   a percentage through the buffer, e.g. `C-u 7 M-<` to jump to 70%)
 
-[basic editing commands]: https://www.gnu.org/software/emacs/manual/html_node/emacs/Basic.html
+[basic editing commands]: https://www.gnu.org/software/emacs/manual/html_node/emacs/Basic.html "GNU Emacs Manual"
 
 Working with Regions
 --------------------
