@@ -35,6 +35,15 @@ Set Hooks
 You can now add hooks via Customize. The default hook is
 `turn-on-visual-line-mode`, which will wrap lines at word boundaries.
 
+Change the fountain-scene-heading Face
+--------------------------------------
+
+On the default level of syntax highlighting (2), scene headings are
+highlighted in `font-lock-function-name-face`. It will probably make for
+a nicer writing experience if you just make it bold or underlined.
+
+    M-x customize-face RET fountain-scene-heading
+
 Use Olivetti
 ------------
 
