@@ -1,0 +1,16 @@
+** TODO imenu function                                                :Emacs:
+** TODO convert insert-metadata to skeleton                           :Emacs:
+** Outlining
+*** TODO move current element up/down                                 :Emacs:
+    <M-up> <M-down>
+*** TODO cycle scene heading                                          :Emacs:
+    INT => EXT => I/E
+*** DONE add outline commands to menu
+    CLOSED: [2014-12-26 Fri]
+*** DONE move subtree up/down
+    CLOSED: [2014-11-18 Tue]
+*** DONE subtree/global cycle
+    CLOSED: [2014-11-21 Fri]
+** Agenda
+*** TODO implement Fountain Agenda mode
+*** TODO remove *Occur* funs
