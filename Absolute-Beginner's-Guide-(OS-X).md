@@ -18,7 +18,7 @@ Navigating the Command Line (Terminal.app)
 ------------------------------------------
 
 In order to install Emacs _the right way_ you should install it with
-Homebrew, which requires some basic copy/paste on the command line
+[Homebrew][], which requires some basic copy/paste on the command line
 (Terminal.app). For those who have never worked on the command line, it
 may seem like a scary backdoor into the inner workings of your Mac
 where one wrong command could erase all your data. While
@@ -39,16 +39,17 @@ to get your toes wet. The best I've found is
 Installing Homebrew
 -------------------
 
-Homebrew is a package manager for OS X, which facilitates installing and
+[Homebrew][] is a package manager for OS X, which facilitates installing and
 upgrading various software goodies. Think of it like the Mac App Store
 for open source software.
 
-To install Homebrew, follow the instructions at the bottom of
-[Homebrew's homepage][homebrew].
+To install Homebrew, paste the following into Terminal:
+
+    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 In order to build software, Homebrew requires Apple's Command Line
 Tools, which will install automatically if you're running a recent
-version of OS X. If not, enter the following at the console:
+version of OS X. If not, paste the following:
 
     xcode-select --install
 
@@ -67,7 +68,7 @@ path, but you should get a helpful command to fix that:
 Installing Cocoa Emacs with Homebrew
 ------------------------------------
 
-In order to have Emacs run just like every other OS X app, enter the
+In order to have Emacs run just like every other OS X app, paste the
 following:
 
     brew install emacs --cocoa
@@ -95,8 +96,8 @@ You can add
 
     M-x customize-variable RET package-archives
 
-(This means hold option, press x, then enter
-"customize-variable" return "package-archives").
+(This means hold option, type X, then type
+"customize-variable", then type return, then type "package-archives").
 
 Insert a new element named `melpa-stable` with the URL
 `http://stable.melpa.org/packages/`. Save for future sessions.
