@@ -49,19 +49,25 @@ To install Homebrew, paste the following into Terminal:
 
 In order to build software, Homebrew requires Apple's Command Line
 Tools, which will install automatically if you're running a recent
-version of OS X. If not, paste the following:
-
-    xcode-select --install
-
-If you have an even older version of OS X, this may not work. If this is
-the case, download the latest Command Line Tools from
-https://developer.apple.com/downloads/
+version of OS X. (If this doesn't work, see below.)
 
 Run `brew doctor` to check if your system is ready to build software. It
 might complain that `/usr/bin` comes before `/usr/local/bin` in your
 path, but you should get a helpful command to fix that:
 
     echo export PATH="/usr/local/bin:$PATH" >> ~/.bash_profile
+
+**For Older Versions of OS X**
+
+If Command Line Tools did not install automatically, paste the following into Terminal:
+
+    xcode-select --install
+
+**For Even Older Versions of OS X (We're Talking Ancient)**
+
+If the above method did not work,
+download the latest Command Line Tools from
+https://developer.apple.com/downloads/
 
 [homebrew]: http://brew.sh "Homebrew"
 
