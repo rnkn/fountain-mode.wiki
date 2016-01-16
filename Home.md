@@ -6,6 +6,7 @@ Welcome to the Fountain Mode wiki.
 
 ### Formatting
 
+- [[Outlining]]
 - [[Specification Additions]]
 
 ### Extending
