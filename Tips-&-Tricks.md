@@ -70,15 +70,6 @@ Emacs is relatively unique in its abilty to have multiple windows open
 at separate parts of a file (and how easy this is). Just split the frame
 horizontally with `C-x 2` or vertically with `C-x 3`.
 
-Use Vi Mode
------------
-
-If most of the time you spend writing a screenplay is rereading it
-then you will want to navigate easily. This is where Vim beats Emacs.
-Bind `vi-mode` to something simple, like `ESC ESC`:
-
-    (gloabl-set-key (kbd "ESC ESC") 'vi-mode)
-
 Use Version Control
 -------------------
 
