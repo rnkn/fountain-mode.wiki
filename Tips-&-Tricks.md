@@ -76,7 +76,7 @@ Use Version Control
 The way I work is to start a screenplay as a single `.fountain` file in
 its own `git` repository:
 
-    ~/Git/Koreatown/Koreatown.fountain
+    ~/Git/The Enormous Obviate/The Enormous Obviate.fountain
 
 I commit with each major change or pass on the script, and tag the
 history when I share with someone, so I can always reference exactly
