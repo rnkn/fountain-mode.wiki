@@ -113,7 +113,7 @@ Insert a new element named `melpa-stable` with the URL
 Installing Fountain Mode
 ------------------------
 
-To install Fountain Mode via MELPA:
+To install Fountain Mode via MELPA-stable:
 
     M-x package-install RET fountain-mode
 
