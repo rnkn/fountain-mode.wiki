@@ -37,11 +37,19 @@ editing commands are:
 - <kbd>C-c C-p</kbd> `fountain-outline-previous ARG`
 
   Move to the previous heading line.
-- <kbd>C-c C-u</kbd> `fountain-outline-up ARG`  
+
+- <kbd>C-c C-u</kbd> `fountain-outline-up ARG`
+
   Move to the visible heading line of which the present line is a subheading.
-- <kbd>C-c C-v</kbd> `fountain-outline-shift-down ARG`  
+
+- <kbd>C-c C-v</kbd> `fountain-outline-shift-down ARG`
+
   Move the current subtree down past ARG headings of same level.
-- <kbd>C-c C-^</kbd> `fountain-outline-shift-up ARG`  
+
+- <kbd>C-c C-^</kbd> `fountain-outline-shift-up ARG`
+
   Move the current subtree up past ARG headings of same level.
-- <kbd>C-c C-SPC</kbd> `fountain-outline-mark`  
+
+- <kbd>C-c C-SPC</kbd> `fountain-outline-mark`
+
   Mark the current subtree.
