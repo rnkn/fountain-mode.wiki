@@ -2,14 +2,6 @@ The Fountain syntax specification maintained by Stu Maschwitz and John
 August is available at <http://fountain.io/syntax/>. The following
 details additions to that specification specific to Fountain Mode.
 
-### Scene Numbers
-
-Support forthcoming.
-
-### Dual Dialog
-
-Support forthcoming.
-
 ### Multiple Blank Lines
 
 Multiple blank lines will never be exported. Consider the following:
