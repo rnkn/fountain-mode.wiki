@@ -40,3 +40,17 @@ Beginning with 2.0, Fountain Mode's HTML export is intended for web viewing.
 screenplays, with contributions incorporated into Fountain Mode and vice versa.
 
 [mcqueen]: https://github.com/rnkn/mcqueen
+
+Troubleshooting
+---------------
+
+There are now a lot more customizable variables, and Fountain Mode relies on
+many of these being set a specific way to work.
+
+If you're using 2.0 from MELPA-stable you should have nothing to worry about,
+but if you installed via MELPA, please note that it may be possible to customize
+something in a way that breaks functionality with an update, if the structure of
+that custom variable changes.
+
+If something is not working the way it probably should, try erasing
+customization in the relevant custom group.
