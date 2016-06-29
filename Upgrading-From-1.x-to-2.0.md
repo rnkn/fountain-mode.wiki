@@ -12,7 +12,7 @@ fountain-export-buffer-to-pdf-via-html -> fountain-export-to-latex
 fountain-export-pdf-via-html-command -> fountain-export-shell-command
 fountain-short-time-format -> fountain-generic-template-replace-functions
 fountain-long-time-format -> fountain-generic-template-replace-functions
-fountain-uuid-func -> [use third-party package instead]
+fountain-uuid-func -> [use third-party package.]
 fountain-export-bold-scene-headings -> fountain-export-scene-heading-format
 fountain-export-underline-scene-headings -> fountain-export-scene-heading-format
 fountain-export-double-space-scene-headings -> fountain-export-scene-heading-format
