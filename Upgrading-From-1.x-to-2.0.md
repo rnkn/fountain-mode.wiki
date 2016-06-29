@@ -4,14 +4,12 @@ Variable Changes
 Below is a hopefully exhaustive list of obsolete variables.
 
 ~~~
-fountain-export-inline-style -> fountain-export-html-use-inline-style
-fountain-export-style-template -> fountain-export-html-style-template
+fountain-export-inline-style -> [use inline style.]
+fountain-export-style-template -> fountain-export-templates
 fountain-export-title-page-left-template -> fountain-export-contact-template
 fountain-export-title-page-right-template -> fountain-export-contact-template
 fountain-export-buffer-to-pdf-via-html -> fountain-export-to-latex
 fountain-export-pdf-via-html-command -> fountain-export-shell-command
-fountain-short-time-format -> fountain-generic-template-replace-functions
-fountain-long-time-format -> fountain-generic-template-replace-functions
 fountain-uuid-func -> [use third-party package.]
 fountain-export-bold-scene-headings -> fountain-export-scene-heading-format
 fountain-export-underline-scene-headings -> fountain-export-scene-heading-format
