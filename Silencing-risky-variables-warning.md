@@ -2,7 +2,7 @@ The LaTeX export template is only designed to work with XeTeX. For convenience, 
 
 The variable `tex-command` is marked as a "risky" local variable, so Emacs will ask you each time if you are really sure you want to apply it.
 
-If you use [AUCTeX]() you can safely remove the line
+If you use [AUCTeX](https://www.gnu.org/software/auctex/) you can safely remove the line
 ~~~
 % tex-command: "xelatex"
 ~~~
