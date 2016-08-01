@@ -13,3 +13,4 @@ Welcome to the Fountain Mode wiki.
 ### Extending
 
 - [[Tips & Tricks]]
+- [[Silencing risky variables warning]]
