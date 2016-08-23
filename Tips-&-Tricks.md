@@ -7,7 +7,7 @@ Here are a few useful key-bindings:
 - `M-c` to capitalize word
 - `M-l` to downcase word
 - `M-u` to upcase word
-- `M-(` to insert double parentheses (e.g. good for inserting in dialog)
+- `M-(` to insert double parentheses (e.g. good for inserting in dialogue)
 - `M-)` to move point past parentheses and insert newline
 - `M-{` and `M-}` to navigate by paragraph
 - `M-=` to count words in region (`C-x h` to mark the accessible buffer
@@ -52,7 +52,7 @@ You set a desired text body width to automatically resize window margins
 to keep the text comfortably in the middle of the window. Also,
 optionally hide the mode-line. Install Olivetti with:
 
-    M-x package-install RET olivetii
+    M-x package-install RET olivetti
 
 You can turn on Olivetti every time you start Fountain Mode by adding
 the hook `turn-on-olivetti-mode`, in which case you can remove the
