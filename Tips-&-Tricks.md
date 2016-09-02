@@ -25,6 +25,9 @@ To focus on only a selected region of a screenplay, select the scene/s
 and use `C-x n n` to narrow to that region. `C-x n w` will widen the
 region again.
 
+Better yet, use `narrow-to-subtree` from [Org Mode](http://orgmode.org):
+`C-x n s` to narrow to the current scene or section.
+
 The same applies if you want to only export a region of your screenplay.
 You can also set `fountain-export-include-title-page` to `nil` to omit a
 title page.
