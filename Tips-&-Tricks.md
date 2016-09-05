@@ -4,19 +4,18 @@ Basic Text Editing
 It's worthwhile reading Emacs manual section [Basic Editing Commands][].
 Here are a few useful key-bindings:
 
-- `M-a` to navigate backward sentence
-- `M-e` to navigate forward sentence
-- `M-c` to capitalize word
-- `M-l` to downcase word
-- `M-u` to upcase word
-- `M-(` to insert double parentheses (e.g. good for inserting in dialogue)
-- `M-)` to move point past parentheses and insert newline
-- `M-{` and `M-}` to navigate by paragraph
-- `M-=` to count words in region (`C-x h` to mark the accessible buffer
+- <kbd>M-c</kbd> to capitalize word
+- <kbd>M-l</kbd> to downcase word
+- <kbd>M-u</kbd> to upcase word
+- <kbd>M-(</kbd> to insert double parentheses (e.g. good for inserting in dialogue)
+- <kbd>M-)</kbd> to move point past parentheses and insert newline
+- <kbd>M-a</kbd> and <kbd>M-e</kbd> to navigate by sentence
+- <kbd>M-{</kbd> and <kbd>M-}</kbd> to navigate by paragraph
+- <kbd>M-=</kbd> to count words in region (<kbd>C-x h</kbd> to mark the accessible buffer
   first)
-- `M-/` to autocomplete (`dabbrev`)
-- `M-<` to jump to beginning of buffer (add a numeric prefix to jump to
-  a percentage through the buffer, e.g. `C-u 7 M-<` to jump to 70%)
+- <kbd>M-/</kbd> to autocomplete (`dabbrev`)
+- <kbd>M-<</kbd> to jump to beginning of buffer (add a numeric prefix to jump to
+  a percentage through the buffer, e.g. <kbd>C-u 7 M-<</kbd> to jump to 70%)
 
 [basic editing commands]: https://www.gnu.org/software/emacs/manual/html_node/emacs/Basic.html "GNU Emacs Manual"
 
@@ -24,11 +23,11 @@ Working with Regions
 --------------------
 
 To focus on only a selected region of a screenplay, select the scene/s
-and use `C-x n n` to narrow to that region. `C-x n w` will widen the
+and use <kbd>C-x n n</kbd> to narrow to that region. <kbd>C-x n w</kbd> will widen the
 region again.
 
 Better yet, use `org-narrow-to-subtree` from [Org Mode](http://orgmode.org):
-`C-x n s` to narrow to the current scene or section.
+<kbd>C-x n s</kbd> to narrow to the current scene or section.
 
 The same applies if you want to only export a region of your screenplay.
 You can also set `fountain-export-include-title-page` to `nil` to omit a
@@ -73,7 +72,7 @@ Use Multiple Windows
 
 Emacs is relatively unique in its abilty to have multiple windows open
 at separate parts of a file (and how easy this is). Just split the frame
-horizontally with `C-x 2` or vertically with `C-x 3`.
+horizontally with <kbd>C-x 2</kbd> or vertically with <kbd>C-x 3</kbd>.
 
 Use Version Control
 -------------------
