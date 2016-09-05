@@ -4,6 +4,8 @@ Basic Text Editing
 It's worthwhile reading Emacs manual section [Basic Editing Commands][].
 Here are a few useful key-bindings:
 
+- `M-a` to navigate backward sentence
+- `M-e` to navigate forward sentence
 - `M-c` to capitalize word
 - `M-l` to downcase word
 - `M-u` to upcase word
