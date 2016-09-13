@@ -11,6 +11,7 @@ Here are a few useful key-bindings:
 - <kbd>M-)</kbd> to move point past parentheses and insert newline
 - <kbd>M-a</kbd> and <kbd>M-e</kbd> to navigate by sentence
 - <kbd>M-{</kbd> and <kbd>M-}</kbd> to navigate by paragraph
+- <kbd>C-x DEL</kbd> to backward kill sentence
 - <kbd>M-=</kbd> to count words in region (<kbd>C-x h</kbd> to mark the accessible buffer
   first)
 - <kbd>M-/</kbd> to autocomplete (`dabbrev`)
