@@ -1,6 +1,6 @@
 [Highland](http://www.quoteunquoteapps.com/highland/) is a macOS app for working
 with Fountain files. Or it was originally; the new version has branched out into
-Markdown and a quasi-Fountain format (Highland-Fountain?).
+Markdown and a new quasi-Fountain format (Highland-Fountain?).
 
 If you only use Highland for your Fountain screenwriting, you probably welcome
 that the app sets a custom Finder icon to any `*.fountain` file. This occurs
