@@ -20,6 +20,12 @@ Here are a few useful key-bindings:
 
 [basic editing commands]: https://www.gnu.org/software/emacs/manual/html_node/emacs/Basic.html "GNU Emacs Manual"
 
+Rebind Caps Lock to Control
+---------------------------
+
+The control key (<kbd>C-</kbd> in Emacs) is difficult to reach on many
+keyboards.
+
 Working with Regions
 --------------------
 
