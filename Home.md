@@ -12,5 +12,5 @@ Welcome to the Fountain Mode wiki.
 
 ### Extending
 
-- [[Tips & Tricks]]
+- [[Tips and Tricks]]
 - [[Silencing risky variables warning]]
