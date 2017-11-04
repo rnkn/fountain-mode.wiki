@@ -76,4 +76,4 @@ Charlie's line.
     Too dashing?
 
 For compatibility with other Fountain apps, you can add a non-breaking
-space with `C-x 8 RET non-breaking space RET`.
+space with `C-x 8 SPC`.
