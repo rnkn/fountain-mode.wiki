@@ -26,54 +26,8 @@ no-brainer.
 
 To force a blank link, see https://github.com/rnkn/fountain-mode/issues/18
 
-### Comments (Boneyard)
-
-Fountain Mode supports two comments syntaxes.
-
-    /* this text is a comment */
-
-    // this text is
-    // also a comment
-
-Both syntax will be parsed as comments, however you can make the
-latter default with the option `fountain-switch-comment-syntax`. The
-reason for supporting both isn't rocket science, Fountain takes its
-commenting syntax from the C programming language, which has a
-[well-documented problem](https://en.wikipedia.org/wiki/C_syntax#Comments)
-of accidental nested comments. This problem is already solved; I'm
-just taking the same solution and applying it here.
-
 ### Transitions
 
 The official spec says transitions end in `TO:` but in the spirit of
 open source, you can add whatever suffixes you like to
 `fountain-trans-list`.
-
-### Punctuation
-
-The official spec says that no conversion is performed on punctuation.
-This doesn't work well for Emacs if you want to include "smart
-quotes". Setting the option `fountain-export-convert-quotes` will
-convert TeX-style quotes in the following:
-
-    TITLE: ``DON'T LOOK NOW''
-    
-    TITLE: “DON’T LOOK NOW”
-
-### Non-breaking Space
-
-Non-breaking spaces are useful for avoiding hanging dashes and make sure
-names and such remain on the same line. It's just cleaner.
-
-You can insert a non-breaking space by inserting `\\s` (backslash
-space). The following will prevent a hanging dash at the end of
-Charlie's line.
-
-    CHARLIE
-    I don't want to deal with any hanging dashes, I'm\ -
-    
-    STEPHANIE
-    Too dashing?
-
-For compatibility with other Fountain apps, you can add a non-breaking
-space with `C-x 8 SPC`.
