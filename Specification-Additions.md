@@ -1,5 +1,5 @@
 The Fountain syntax specification maintained by Stu Maschwitz and John
-August is available at <http://fountain.io/syntax/>. The following
+August is available at <http://fountain.io/syntax>. The following
 details additions to that specification specific to Fountain Mode.
 
 ### Multiple Blank Lines
