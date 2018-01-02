@@ -1,0 +1,5 @@
+The function `fountain-dwim` (Do What I Mean, bound to <kbd>TAB</kbd> by default) allows the traditional enter/tab writing style so you can write without thinking much. You'll get a different action depending on context:
+
+1. If point is at a scene heading or section heading, or if prefixed with `ARG` (<kbd>C-u TAB</kbd>) call `fountain-outline-cycle`.
+2. If point is at an directive to an included file, call `fountain-include-find-file`. This opens the included file in a new buffer for editing.
+3. Otherwise, upcase the current line and active auto-upcasing. This highlights the current line with face `fountain-auto-upcase-highlight` and will continue to upcase inserted characters until the command is called again or point moves to a different line (either by inserting a new line or point motion). This allows a flexible style of entering character names. You may press <kbd>TAB</kbd> before, during or after typing the name to get the same result.
