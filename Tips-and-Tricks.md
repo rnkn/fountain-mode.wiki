@@ -33,12 +33,13 @@ To focus on only a selected region of a screenplay, select the scene/s
 and use <kbd>C-x n n</kbd> to narrow to that region. <kbd>C-x n w</kbd> will widen the
 region again.
 
-Better yet, use `org-narrow-to-subtree` from [Org Mode](http://orgmode.org):
-<kbd>C-x n s</kbd> to narrow to the current scene or section.
-
 The same applies if you want to only export a region of your screenplay.
 You can also set `fountain-export-include-title-page` to `nil` to omit a
 title page.
+
+Fountain Mode now comes with `fountain-outine-to-indirect-buffer` <kbd>C-c C-x
+b</kbd>, which will clone the current scene/section in an indirect buffer. It's
+a great way to really focus on the section you're writing.
 
 Set Hooks
 ---------
@@ -54,6 +55,15 @@ highlighted in `font-lock-function-name-face`. It will probably make for
 a nicer writing experience if you just make it bold or underlined.
 
     M-x customize-face RET fountain-scene-heading
+
+Customize recenter-positions
+----------------------------
+
+I've found it nice to have C-l reposition the text to about 0.2 of the way down
+the screen. This keeps the last block on screen while leaving a comfortable
+amount of space below.
+
+    M-x customize-option RET recenter-positions RET
 
 Use Olivetti
 ------------
