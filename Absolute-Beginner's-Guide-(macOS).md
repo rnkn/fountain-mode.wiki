@@ -113,7 +113,7 @@ Insert a new element named `melpa-stable` with the URL
 [melpa-stable]: http://stable.melpa.org "MELPA"
 
 Simple Install
-—————————————-
+--------------
 
 You can install a prebuilt, modern version, no muss, no fuss, works like a launchable Mac app while still retaining maximal emacs behavior from: https://emacsformacosx.com Then install fountain-mode package as below. Package repositories are already set up for you.
 
