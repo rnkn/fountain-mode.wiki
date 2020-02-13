@@ -33,11 +33,7 @@ To focus on only a selected region of a screenplay, select the scene/s
 and use <kbd>C-x n n</kbd> to narrow to that region. <kbd>C-x n w</kbd> will widen the
 region again.
 
-The same applies if you want to only export a region of your screenplay.
-You can also set `fountain-export-include-title-page` to `nil` to omit a
-title page.
-
-Fountain Mode now comes with `fountain-outine-to-indirect-buffer` <kbd>C-c C-x
+Fountain Mode comes with `fountain-outine-to-indirect-buffer` <kbd>C-c C-x
 b</kbd>, which will clone the current scene/section in an indirect buffer. It's
 a great way to really focus on the section you're writing.
 
